@@ -7,58 +7,59 @@ A curated list of developer tools, SDKs, libraries, utilities, and resources for
 
 ## Contents
 
-* [Contents](#contents)
-* [Community](#community)
-* [Legend](#legend)
-* [SDKs](#sdks)
-  * [JavaScript/TypeScript](#javascripttypescript)
-  * [Python](#python)
-  * [Java](#java)
-  * [Go](#go)
-  * [Rust](#rust)
-  * [Kotlin](#kotlin)
-  * [C#/.NET](#cnet)
-  * [Scala](#scala)
-  * [Dart](#dart)
-  * [Ruby](#ruby)
-  * [C/C++](#cc)
-  * [Swift](#swift)
-* [Frameworks](#frameworks)
-* [Testing Tools](#testing-tools)
-  * [Authorization Testing](#authorization-testing)
-* [Libraries](#libraries)
-* [Utilities](#utilities)
-  * [Proxies and Gateways](#proxies-and-gateways)
-  * [Development Tools](#development-tools)
-* [Hosting](#hosting)
-* [Templates](#templates)
-* [Resources](#resources)
-* [Tutorials](#tutorials)
-* [Related awesome lists:](#related-awesome-lists)
+- [Awesome MCP DevTools ](#awesome-mcp-devtools-)
+  - [Contents](#contents)
+  - [Community](#community)
+  - [Legend](#legend)
+  - [SDKs](#sdks)
+    - [JavaScript/TypeScript](#javascripttypescript)
+    - [Python](#python)
+    - [Java](#java)
+    - [Go](#go)
+    - [Rust](#rust)
+    - [Kotlin](#kotlin)
+    - [C#/.NET](#cnet)
+    - [Scala](#scala)
+    - [Dart](#dart)
+    - [Ruby](#ruby)
+    - [C/C++](#cc)
+    - [Swift](#swift)
+  - [Frameworks](#frameworks)
+  - [Testing Tools](#testing-tools)
+    - [Authorization Testing](#authorization-testing)
+  - [Libraries](#libraries)
+  - [Utilities](#utilities)
+    - [Proxies and Gateways](#proxies-and-gateways)
+    - [Development Tools](#development-tools)
+  - [Hosting](#hosting)
+  - [Templates](#templates)
+  - [Resources](#resources)
+  - [Tutorials](#tutorials)
+  - [Related awesome lists:](#related-awesome-lists)
 
 ---
 
 ## Community
 
-* [r/mcp Reddit](https://www.reddit.com/r/mcp)
-* [Discord Server](https://glama.ai/mcp/discord)
+- [r/mcp Reddit](https://www.reddit.com/r/mcp)
+- [Discord Server](https://glama.ai/mcp/discord)
 
 ## Legend
 
-* 🎖️ official MCP resource
-* programming language
-  * #️⃣ - C# Codebase
-  * 〽️ – Scala codebase
-  * ☕ - Java codebase
-  * 🎯 - Dart codebase
-  * 🏎️ – Go codebase
-  * 🐍 – Python codebase
-  * 💎 – Ruby codebase
-  * 📇 – TypeScript codebase
-  * 🔶 - Kotlin codebase
-  * 🦀 – Rust codebase
-  * 🌊 – C/C++ codebase
-  * 🍎 – Swift codebase
+- 🎖️ official MCP resource
+- programming language
+  - #️⃣ - C# Codebase
+  - 〽️ – Scala codebase
+  - ☕ - Java codebase
+  - 🎯 - Dart codebase
+  - 🏎️ – Go codebase
+  - 🐍 – Python codebase
+  - 💎 – Ruby codebase
+  - 📇 – TypeScript codebase
+  - 🔶 - Kotlin codebase
+  - 🦀 – Rust codebase
+  - 🌊 – C/C++ codebase
+  - 🍎 – Swift codebase
 
 ## SDKs
 
@@ -71,6 +72,7 @@ SDKs are ordered by their popularity as determined by GitHub stars.
 If an SDK is part of a monorepo, it should have a name in the form of `github-owner/github-repo#project-name`.
 
 If an SDK is part of a monorepo, its popularity is counted as 0 stars.
+
 </details>
 
 ### JavaScript/TypeScript
@@ -124,7 +126,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 
 ### Dart
 
-- [leehack/mcp_dart](https://github.com/leehack/mcp_dart/) 🎯 - This library aims to provide a simple and intuitive way to implement MCP servers and clients in Dart 
+- [leehack/mcp_dart](https://github.com/leehack/mcp_dart/) 🎯 - This library aims to provide a simple and intuitive way to implement MCP servers and clients in Dart
 
 ### Ruby
 
@@ -150,10 +152,11 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [stephencme/create-mcp-ts](https://github.com/stephencme/create-mcp-ts) 📇 - Create a new MCP server in TypeScript, batteries included - supports user-defined templates!
 - [Upsonic/gpt-computer-assistant](https://github.com/Upsonic/gpt-computer-assistant) 🐍 – Framework to build vertical AI agent
 
-## Testing Tools 
-> Tools for testing MCP servers and clients 
+## Testing Tools
 
-- [mclenhard/mcp-evals](https://github.com/mclenhard/mcp-evals) 🤖 - Package and Github action for running evals. 
+> Tools for testing MCP servers and clients
+
+- [mclenhard/mcp-evals](https://github.com/mclenhard/mcp-evals) 🤖 - Package and Github action for running evals.
 - [mcpjam/inspector](https://github.com/MCPJam/inspector) - Testing and debugging MCP servers.
 - [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) 📇 🎖️ - UI for testing MCP servers.
 - [wong2/mcp-cli](https://github.com/wong2/mcp-cli) 🤖 - Command line inspector for manual testing
@@ -161,14 +164,17 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [loopwork-ai/Companion](https://github.com/loopwork-ai/Companion) - Companion is a utility for testing and debugging your MCP servers on macOS, iOS, and visionOS.
 
 ### Authorization Testing
+
 > Resources for testing MCP servers with authentication and authorization
 
 - [NapthaAI/http-oauth-mcp-server](https://github.com/NapthaAI/http-oauth-mcp-server) 📇 - Example implementation of a remote MCP server with OAuth authentication
 - [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk/tree/main/examples/servers/simple-auth/mcp_simple_auth) 🐍 🎖️ - Example authenticated SSE server in the official Python SDK
+- [auth0/auth0-mcp-server](https://github.com/auth0/auth0-mcp-server) 🎖️📇 - Configure your Auth0 applications and APIs
 
 Public test endpoints:
+
 - [Asana MCP Server](https://mcp.asana.com/sse) - Production SSE endpoint for testing OAuth flows
-- [Sentry MCP Server](https://mcp.sentry.dev/sse) - Production SSE endpoint for testing OAuth flows  
+- [Sentry MCP Server](https://mcp.sentry.dev/sse) - Production SSE endpoint for testing OAuth flows
 - [Atlassian MCP Server](https://mcp.atlassian.com/v1/sse) - Production SSE endpoint for testing OAuth flows (requires allowlisting)
 
 ## Libraries
@@ -227,7 +233,6 @@ Public test endpoints:
 - [dart-mcp-server-template](https://github.com/jhgaylor/dart-mcp-server-template) 🎯 - A template repository for creating Dart MCP servers. Provides a starting point with Docker configuration, http+stdio transport bindings, and a standard Dart project structure
 - [rails-mcp-startup-boilerplate](https://github.com/f/mcp-startup-boilerplate) 💎 - A Rails template for creating Paid MCP servers compatible with Claude Integrations. It uses Rails 8.0.2, Devise, Doorkeeper, FastMCP and Stripe. Has a built-in UI.
 
-
 ## Resources
 
 > Documentation, guides, standards, and learning materials for Model Context Protocol and MCP server development.
@@ -237,8 +242,8 @@ Public test endpoints:
 
 ## Tutorials
 
-* [Setup Claude Desktop App to Use a SQLite Database](https://youtu.be/wxCCzo9dGj0)
-* [amirshk/mcp-secrets-plugin](https://github.com/amirshk/mcp-secrets-plugin) 🐍 - A reference code to securely store and retrieve sensitive information using the system's native keychain
+- [Setup Claude Desktop App to Use a SQLite Database](https://youtu.be/wxCCzo9dGj0)
+- [amirshk/mcp-secrets-plugin](https://github.com/amirshk/mcp-secrets-plugin) 🐍 - A reference code to securely store and retrieve sensitive information using the system's native keychain
 
 ---
 
